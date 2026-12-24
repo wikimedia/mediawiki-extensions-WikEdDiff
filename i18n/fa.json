@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Cacycle",
+			"LProfo",
 			"Reza1615"
 		]
 	},
@@ -13,6 +14,6 @@
 	"wiked-diff-block-left": "انتقال یافته◀",
 	"wiked-diff-block-right": "▶ انتقال یافته",
 	"wiked-diff-block-left-nounicode": "انتقال یافته >",
-	"wiked-diff-block-right-nounicode": "< انتقال یافته",
+	"wiked-diff-block-right-nounicode": "انتقال‌یافته >",
 	"wiked-diff-error": "خطا: خروجی wikEdDiff در نسخهٔ اصلی وجود ندارد!"
 }
