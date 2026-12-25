@@ -1,0 +1,17 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wiked-diff-desc": "بلاک منتقل کرݨ دی حمایت نال ان لائن طرز دا فرق انجن",
+	"wiked-diff-empty": "(کوئی فرق کائنی)",
+	"wiked-diff-same": "ورژناں دے درمیان کوئی فرق کائنی",
+	"wiked-diff-ins": "شامل کیتا گیا",
+	"wiked-diff-del": "مٹایا گیا",
+	"wiked-diff-block-left": "◀ منتقل کیتا گیا",
+	"wiked-diff-block-right": "منتقل کیتا گیا ▶",
+	"wiked-diff-block-left-nounicode": "< منتقل کیتا گیا",
+	"wiked-diff-block-right-nounicode": "منتقل کیتا گیا >",
+	"wiked-diff-error": "خرابی: wikEdDiff آؤٹ پٹ اصل ورژناں نال مطابقت کائنی رکھدا!"
+}
