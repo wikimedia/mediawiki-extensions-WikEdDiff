@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Cacycle",
-			"Reza1615"
+			"Reza1615",
+			"LProfo"
 		]
 	},
 	"wiked-diff-desc": "سبک درون‌خطی تفاوت با بستهٔ پشتیبانی از انتقال",
@@ -13,6 +14,6 @@
 	"wiked-diff-block-left": "انتقال یافته◀",
 	"wiked-diff-block-right": "▶ انتقال یافته",
 	"wiked-diff-block-left-nounicode": "انتقال یافته >",
-	"wiked-diff-block-right-nounicode": "< انتقال یافته",
+	"wiked-diff-block-right-nounicode": "انتقال‌یافته >",
 	"wiked-diff-error": "خطا: خروجی wikEdDiff در نسخهٔ اصلی وجود ندارد!"
 }
